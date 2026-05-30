@@ -1,0 +1,7 @@
+1. Create a basic pyproject toml pyproject
+2. use setup tools 
+3. create two different scripts that runs two seperate modules 
+4. create the main function to invoke each of the scripts 
+5. use __init__.py and __main__.py 
+6. Understand what __init__.py and __main__.py does 
+7. Understand what are modules in python. [DONE]

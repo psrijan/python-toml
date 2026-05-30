@@ -1,0 +1,9 @@
+[console_scripts]
+ham-cli = ham:main
+spam-cli = spam:main
+
+[gui_scripts]
+spam-gui = spam:main_gui
+
+[spam.magical]
+tomatoes = spam:main_tomatoes

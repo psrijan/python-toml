@@ -1,0 +1,17 @@
+README.rst
+pyproject.toml
+src/main.py
+src/ham/__init__.py
+src/ham/__main__.py
+src/ham/main.py
+src/spam/__init__.py
+src/spam/audio/__init__.py
+src/spam/audio/utils.py
+src/spam/video/__init__.py
+src/spam/video/utils.py
+src/spam_eggs.egg-info/PKG-INFO
+src/spam_eggs.egg-info/SOURCES.txt
+src/spam_eggs.egg-info/dependency_links.txt
+src/spam_eggs.egg-info/entry_points.txt
+src/spam_eggs.egg-info/requires.txt
+src/spam_eggs.egg-info/top_level.txt
